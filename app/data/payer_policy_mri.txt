@@ -1,0 +1,6 @@
+MRI lumbar spine may be approved when the following criteria are met:
+1. Pain persists for more than 6 weeks.
+2. Conservative therapy was attempted, including physical therapy, NSAIDs, or activity modification.
+3. Neurological symptoms are present, such as numbness, radiating pain, weakness, or walking difficulty.
+4. Imaging is medically necessary for treatment planning.
+Required fields include provider NPI, insurance member ID, diagnosis code, CPT code, and therapy dates.

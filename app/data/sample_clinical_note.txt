@@ -1,0 +1,4 @@
+Patient is a 54-year-old male with chronic lower back pain for 8 months.
+Pain radiates to the right leg with numbness and difficulty walking.
+Patient completed NSAIDs, activity modification, and 6 weeks of physical therapy.
+Provider is requesting MRI lumbar spine without contrast for further evaluation.
